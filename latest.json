@@ -1,16 +1,16 @@
 {
   "payload": {
-    "version": "3.4.0",
-    "published": "2026-11-12",
+    "version": "3.5.0",
+    "published": "2026-11-24",
     "notes": {
-      "es": "Calculadora: raíz cuadrada a ambos miembros, funciones (sen, cos, tan, ln, log) con su inversa, simplificar raíces y fracciones paso a paso, y subíndices (x_1).",
-      "en": "Calculator: square root on both sides, functions (sin, cos, tan, ln, log) with their inverse, step-by-step simplifying of roots and fractions, and subscripts (x_1)."
+      "es": "Panel de audio al grabar: ves la onda de tu micrófono, si se escucha bien o hay ruido, y eliges qué entrada grabar. Además, plano cartesiano 2D/3D.",
+      "en": "Audio panel while recording: see your microphone's waveform, whether it sounds right or there is noise, and pick which input to record. Plus a 2D/3D Cartesian plane."
     },
     "windows": {
-      "url": "https://github.com/Kerwin2712/screenpaint-web/releases/download/v3.4.0/ScreenPaint_Installer_v3.4.0.exe",
-      "sha256": "8973a91ddbb3205f49c91d83a5737a7e47eef127cddc9d8d38b65d7228255c2d",
-      "size": 90204929
+      "url": "https://github.com/Kerwin2712/screenpaint-web/releases/download/v3.5.0/ScreenPaint_Installer_v3.5.0.exe",
+      "sha256": "bd0470b12b0a304851f7654fdcf518af419ca744e1daeabe158a1a0e9a89046d",
+      "size": 90316342
     }
   },
-  "signature": "FM_bN4x4eMMYqr0pGD6m8_eoqdBEQiEGu31ddMXD3bwprWLE9SwJf0bYABru0HzM0GtlTfe3fIkgb-Vn7LNLAA"
+  "signature": "X4oMOKekwe7Iapcn1sYKGDRpgcrQ8o6et_eLfwIYohpfFt5ApTMX809Nz2_TotlZjnUx0s857aVL3N7TiV9qDg"
 }

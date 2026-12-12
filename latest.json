@@ -1,16 +1,16 @@
 {
   "payload": {
-    "version": "3.5.0",
-    "published": "2026-11-24",
+    "version": "3.6.0",
+    "published": "2026-12-11",
     "notes": {
-      "es": "Panel de audio al grabar: ves la onda de tu micrófono, si se escucha bien o hay ruido, y eliges qué entrada grabar. Además, plano cartesiano 2D/3D.",
-      "en": "Audio panel while recording: see your microphone's waveform, whether it sounds right or there is noise, and pick which input to record. Plus a 2D/3D Cartesian plane."
+      "es": "Formatos claros en Grabar Recorte (Computadora, Teléfono, Cuadrado) y modo Seguir al mouse suave con cuadrícula guía en formato teléfono.",
+      "en": "Clear device formats in Record Crop (Computer, Phone, Square) and smooth Follow mouse mode with guide grid in phone format."
     },
     "windows": {
-      "url": "https://github.com/Kerwin2712/screenpaint-web/releases/download/v3.5.0/ScreenPaint_Installer_v3.5.0.exe",
-      "sha256": "bd0470b12b0a304851f7654fdcf518af419ca744e1daeabe158a1a0e9a89046d",
-      "size": 90316342
+      "url": "https://github.com/Kerwin2712/screenpaint-web/releases/download/v3.6.0/ScreenPaint_Installer_v3.6.0.exe",
+      "sha256": "817918e1a40a621757bd2805e4c16de5598e2714306692ec3dd592ca957cc5f3",
+      "size": 101981304
     }
   },
-  "signature": "X4oMOKekwe7Iapcn1sYKGDRpgcrQ8o6et_eLfwIYohpfFt5ApTMX809Nz2_TotlZjnUx0s857aVL3N7TiV9qDg"
+  "signature": "pbkOL7HT_xR5tYSq-1YVWxqn5M6tiq2I9o1HLLdDuyQ9sqd8DS7Tqh_VUocTjEzk07S0PeC-lZe7bu1wy2c1CA"
 }

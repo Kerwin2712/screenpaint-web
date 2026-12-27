@@ -1,16 +1,16 @@
 {
   "payload": {
-    "version": "3.6.0",
-    "published": "2026-12-11",
+    "version": "3.7.0",
+    "published": "2026-12-27",
     "notes": {
-      "es": "Formatos claros en Grabar Recorte (Computadora, Teléfono, Cuadrado) y modo Seguir al mouse suave con cuadrícula guía en formato teléfono.",
-      "en": "Clear device formats in Record Crop (Computer, Phone, Square) and smooth Follow mouse mode with guide grid in phone format."
+      "es": "Calculadora visual: previsualización en vivo sin «=» con aceptación rápida (Tab / clic) y resultado en decimal siempre visible en fracciones.",
+      "en": "Visual calculator: live result preview without '=' with quick accept (Tab / click), and decimal readout always visible for fractions."
     },
     "windows": {
-      "url": "https://github.com/Kerwin2712/screenpaint-web/releases/download/v3.6.0/ScreenPaint_Installer_v3.6.0.exe",
-      "sha256": "817918e1a40a621757bd2805e4c16de5598e2714306692ec3dd592ca957cc5f3",
-      "size": 101981304
+      "url": "https://github.com/Kerwin2712/screenpaint-web/releases/download/v3.7.0/ScreenPaint_Installer_v3.7.0.exe",
+      "sha256": "a5491ead611094ac2c19ea40d6e94f3921aeb7962a18234f6c55f7c2222c07db",
+      "size": 101984764
     }
   },
-  "signature": "pbkOL7HT_xR5tYSq-1YVWxqn5M6tiq2I9o1HLLdDuyQ9sqd8DS7Tqh_VUocTjEzk07S0PeC-lZe7bu1wy2c1CA"
+  "signature": "ksUEVqSGA-kkojT2671PU0JGth0u45F09qXuonNucMz6whRaIepiyFHYxXPSgECm_dsjRGKbmSJQzF7s46zDDg"
 }

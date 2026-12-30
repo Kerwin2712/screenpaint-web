@@ -1,16 +1,16 @@
 {
   "payload": {
-    "version": "3.7.0",
-    "published": "2026-12-27",
+    "version": "3.8.0",
+    "published": "2026-12-30",
     "notes": {
-      "es": "Calculadora visual: previsualización en vivo sin «=» con aceptación rápida (Tab / clic) y resultado en decimal siempre visible en fracciones.",
-      "en": "Visual calculator: live result preview without '=' with quick accept (Tab / click), and decimal readout always visible for fractions."
+      "es": "Compra de planes directa por WhatsApp con monto, selector de país y método de pago (Pago Móvil y Binance), botón «Ver planes» en avisos de funciones bloqueadas y mejoras para rutas con caracteres internacionales.",
+      "en": "Direct WhatsApp plan purchase with amount, country selector and payment method (Pago Móvil & Binance), View plans button on locked-feature notices, and improved international path support."
     },
     "windows": {
-      "url": "https://github.com/Kerwin2712/screenpaint-web/releases/download/v3.7.0/ScreenPaint_Installer_v3.7.0.exe",
-      "sha256": "a5491ead611094ac2c19ea40d6e94f3921aeb7962a18234f6c55f7c2222c07db",
-      "size": 101984764
+      "url": "https://github.com/Kerwin2712/screenpaint-web/releases/download/v3.8.0/ScreenPaint_Installer_v3.8.0.exe",
+      "sha256": "e31adf42e4812adb485218ef18d513855947eb2fe0ccdeb6ec0de80fb077181f",
+      "size": 102009489
     }
   },
-  "signature": "ksUEVqSGA-kkojT2671PU0JGth0u45F09qXuonNucMz6whRaIepiyFHYxXPSgECm_dsjRGKbmSJQzF7s46zDDg"
+  "signature": "KrSPMAz_bqO79jDTkhwJoCGdlZ-bNHyc5TDxUw25fUsUQJrpbno2M8u1K7xpb5YQlN1Gu0BaZVK_7H2er6naCA"
 }

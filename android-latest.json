@@ -1,17 +1,17 @@
 {
   "payload": {
-    "version": "1.0.4",
-    "versionCode": 5,
+    "version": "1.0.5",
+    "versionCode": 6,
     "published": "2027-01-01",
     "notes": {
-      "es": "Ocultar barra al abrir Configuraciones, orden y visibilidad de botones, panel de Diseño completo estilo PC (opacidad, 6 presets y Aplicar), memoria de diseño por herramienta, gesto de 3 dedos para Rehacer mejorado, las 4 figuras con imágenes reales (incluye Flecha orientable), herramienta Canal, Calculadora visual, apertura directa en burbuja y captura/recorte directos al portapapeles.",
-      "en": "Hide bar in Settings, customizable button order & visibility, full PC-style Design panel (opacity, 6 presets & Apply mode), per-tool design memory, improved 3-finger Redo tap, all 4 real PNG stamps (including drag-to-point Arrow), Channel tool, Visual Calculator, direct floating bubble launch, and direct screenshot/crop copied to clipboard."
+      "es": "Pizarra a pantalla completa de borde a borde (cubre barra de estado, barra de navegación/taskbar, cutout y rotaciones), gesto de 3 dedos para Rehacer más fiable (soporta rolling taps y cancelaciones del sistema sin interferir con capturas) y eliminación del lag al pasar de dedo a lápiz (entrada sin buffer, traspaso instantáneo dedo→lápiz y trazos con presión cacheados).",
+      "en": "True edge-to-edge fullscreen whiteboard (covers status bar, navigation/taskbar, cutout and orientation changes), more reliable 3-finger Redo tap gesture (supports rolling taps and OS cancel rescue), and zero-lag finger-to-stylus handover with unbuffered input dispatch and cached pressure-bucket stroke rendering."
     },
     "android": {
-      "url": "https://github.com/Kerwin2712/screenpaint-web/releases/download/android-v1.0.4/ScreenPaint_Tablet_v1.0.4-debug.apk",
-      "sha256": "afc9f95fd09a186d0b2703eda49d26a52629ea5815def9472caf22f68d6fea05",
-      "size": 22502666
+      "url": "https://github.com/Kerwin2712/screenpaint-web/releases/download/android-v1.0.5/ScreenPaint_Tablet_v1.0.5-debug.apk",
+      "sha256": "48ac47babc1f1c12239ed117e620fa70234cc1564da561deb5b2d2688d8e8cee",
+      "size": 22519050
     }
   },
-  "signature": "R9U42wSkmJBvLZnEgI6lv2AJFgqsKd83tngt7PEjSMKXkagexld426lcZhnG1DvvJe6ZYkQJa26eLbCgGPS0AQ"
+  "signature": "yo6cE07fkZOEFCOxPjLsly_rKPOb7kp_vUxCwLpRTFzqzuFvjVrYoWWj9GgOpxz1WWcmLdfvrcgL22w58PPOBw"
 }

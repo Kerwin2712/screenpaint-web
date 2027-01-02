@@ -1,0 +1,17 @@
+{
+  "payload": {
+    "version": "1.0.2",
+    "versionCode": 3,
+    "published": "2027-01-01",
+    "notes": {
+      "es": "Burbujas flotantes estilo PC sin marco extra, sub-burbujas en medialuna alrededor del ojo y deshacer/rehacer dividido.",
+      "en": "PC-style floating bubbles without extra borders, crescent sub-bubbles around the eye, and split undo/redo."
+    },
+    "android": {
+      "url": "https://github.com/Kerwin2712/screenpaint-web/releases/download/android-v1.0.2/ScreenPaint_Tablet_v1.0.2-debug.apk",
+      "sha256": "047b7ce1a37de46dd461dfc9449f27564fe4cdb88d88dc87f9e69245a6eb8534",
+      "size": 22327804
+    }
+  },
+  "signature": "s_aSIa6_ToxtlabD9CAFEdSr6hdbyBOte8RB1Vz0Vflvnq195C4o9j_udK1Ts6u5AO28jR6J4LT1cDa4JXW0BA"
+}

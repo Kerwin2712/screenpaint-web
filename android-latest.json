@@ -1,17 +1,17 @@
 {
   "payload": {
-    "version": "1.0.2",
-    "versionCode": 3,
+    "version": "1.0.4",
+    "versionCode": 5,
     "published": "2027-01-01",
     "notes": {
-      "es": "Burbujas flotantes estilo PC sin marco extra, sub-burbujas en medialuna alrededor del ojo y deshacer/rehacer dividido.",
-      "en": "PC-style floating bubbles without extra borders, crescent sub-bubbles around the eye, and split undo/redo."
+      "es": "Ocultar barra al abrir Configuraciones, orden y visibilidad de botones, panel de Diseño completo estilo PC (opacidad, 6 presets y Aplicar), memoria de diseño por herramienta, gesto de 3 dedos para Rehacer mejorado, las 4 figuras con imágenes reales (incluye Flecha orientable), herramienta Canal, Calculadora visual, apertura directa en burbuja y captura/recorte directos al portapapeles.",
+      "en": "Hide bar in Settings, customizable button order & visibility, full PC-style Design panel (opacity, 6 presets & Apply mode), per-tool design memory, improved 3-finger Redo tap, all 4 real PNG stamps (including drag-to-point Arrow), Channel tool, Visual Calculator, direct floating bubble launch, and direct screenshot/crop copied to clipboard."
     },
     "android": {
-      "url": "https://github.com/Kerwin2712/screenpaint-web/releases/download/android-v1.0.2/ScreenPaint_Tablet_v1.0.2-debug.apk",
-      "sha256": "4805a702cc41ad821daeb8e875c665848ec9d504da0c00c3532dc02275e9751e",
-      "size": 22349769
+      "url": "https://github.com/Kerwin2712/screenpaint-web/releases/download/android-v1.0.4/ScreenPaint_Tablet_v1.0.4-debug.apk",
+      "sha256": "afc9f95fd09a186d0b2703eda49d26a52629ea5815def9472caf22f68d6fea05",
+      "size": 22502666
     }
   },
-  "signature": "oiGLBBKT2dytiUU7GvSvWWIr_ZcmpM9sNQTvtMB7LY_eez6pFB6ZqisQkKAoOj12WkF2MQFT0DBqhT9L1N6XDw"
+  "signature": "R9U42wSkmJBvLZnEgI6lv2AJFgqsKd83tngt7PEjSMKXkagexld426lcZhnG1DvvJe6ZYkQJa26eLbCgGPS0AQ"
 }
